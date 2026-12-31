@@ -11,7 +11,7 @@ class Node {
     }
 }
 
-public class Tree2 {
+class Tree2 {
 
     public static Node buildTree(int[] arr) {
 

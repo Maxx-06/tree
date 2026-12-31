@@ -1,6 +1,6 @@
 package Basic;
 // this is a basic tree implementation
-public class Tree01 {
+class Tree01 {
     public static void main(String[] args) {
         Node root = new Node(9);
         root.left = new Node(8);
