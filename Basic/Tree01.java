@@ -1,6 +1,18 @@
 package Basic;
 // this is a basic tree implementation
 class Tree01 {
+
+    public static class Node{
+    int val;
+    Node left;
+    Node right;
+
+    public Node(int a){
+        this.val = a;
+        this.left = null;
+        this.right = null;
+    }
+}
     public static void main(String[] args) {
         Node root = new Node(9);
         root.left = new Node(8);
@@ -50,14 +62,4 @@ class Tree01 {
     }
 }
 
-class Node{
-    int val;
-    Node left;
-    Node right;
 
-    public Node(int a){
-        this.val = a;
-        this.left = null;
-        this.right = null;
-    }
-}
