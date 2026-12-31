@@ -59,5 +59,26 @@ public class Tree2 {
 
         Node root = buildTree(arr);
         preOrder(root);
+        System.err.println("size : "+findSize(root));
+    }
+
+    public static int findSize(Node root){
+        if (root == null) return 0;
+        int count = 0;
+        Node temp = root;
+        Stack<Node> s = new Stack<>();
+        s.push(temp);
+        while(!s.isEmpty()){
+            Node c = s.pop();
+            count++;
+            if(c.left != null){
+                s.push(c.left);
+            }
+
+            if(c.right != null){
+                s.push(c.right);
+            }
+        }
+        return count;
     }
 }
