@@ -1,3 +1,4 @@
+package Basic;
 // this is a basic tree implementation
 public class Tree01 {
     public static void main(String[] args) {
