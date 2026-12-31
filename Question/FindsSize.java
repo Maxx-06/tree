@@ -27,6 +27,7 @@ public class FindsSize {
     public static int find_size_by_preorder(Node root){
 
         if(root == null) return 0;
+        // System.err.println(root.val);
         return 1 + find_size_by_preorder(root.left) + find_size_by_preorder(root.right);
 
     }
