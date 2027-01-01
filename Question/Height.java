@@ -27,5 +27,6 @@ public class Height {
         Node root = Node.buildTree(arr);
         System.err.println("Height of Tree: " + height(root,-1));
         System.err.println("Height of Tree part 2: " + height2(root));
+        // basically for node who dont have any child we will consider its level 0 instead of 1
     }
 }
